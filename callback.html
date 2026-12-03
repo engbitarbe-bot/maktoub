@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Maktoub Publisher – Connected</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 16px;background:#fff;color:#1a1817}h1{font-size:28px}</style></head>
+<body><h1>Maktoub Publisher</h1><p id="m">Processing TikTok sign-in…</p>
+<script>
+var p=new URLSearchParams(location.search);
+document.getElementById('m').textContent=p.get('code')?'TikTok account connected. You can close this page.':(p.get('error')?'Sign-in was cancelled or failed: '+p.get('error'):'This page completes the TikTok sign-in for Maktoub Publisher.');
+</script></body></html>
