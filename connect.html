@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Maktoub Publisher – Connect</title>
+<style>body{font:16px/1.6 system-ui,sans-serif;max-width:640px;margin:48px auto;padding:0 16px;background:#fff;color:#1a1817}h1{font-size:28px}a.btn{display:inline-block;background:#fe2c55;color:#fff;font-weight:700;text-decoration:none;padding:14px 22px;border-radius:10px}</style></head>
+<body><h1>Maktoub Publisher</h1>
+<p>Connect the Maktoub TikTok account so the team can publish the channel's own videos.</p>
+<p>Permissions requested: basic profile (user.info.basic), upload and publish videos (video.upload, video.publish).</p>
+<p><a class="btn" id="go" href="#">Connect TikTok</a></p>
+<script>
+var s=Math.random().toString(36).slice(2);try{sessionStorage.setItem('st',s)}catch(e){}
+var q=new URLSearchParams({client_key:'sbawlc94hdbfn5xm19',scope:'user.info.basic,video.upload,video.publish',response_type:'code',redirect_uri:'https://engbitarbe-bot.github.io/maktoub/callback.html',state:s});
+document.getElementById('go').href='https://www.tiktok.com/v2/auth/authorize/?'+q;
+</script></body></html>
